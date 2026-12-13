@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "com.vibrator.pro",
+    "restype": "quick_app",
+    "name": "震动调试器",
+    "description": "这是一个小米手环的震动调试器，有短震、长震，还有震动间隔等的调节，还有更换壁纸的功能，按钮大小可以调节 字体大小可以调节",
+    "preview": [
+      "media/1000103658.webp",
+      "media/1000103659.webp",
+      "media/1000103660.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/1000103657.webp",
+    "author": [
+      {
+        "name": "bandbbs_3348206",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "4.3.0",
+      "file_name": "downloads/e212cc6a8ecd46f4a7a4522cbdfbe99b.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "4.3.0",
+      "file_name": "downloads/e212cc6a8ecd46f4a7a4522cbdfbe99b.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}
